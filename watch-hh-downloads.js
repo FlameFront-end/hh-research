@@ -16,8 +16,11 @@ const ROUTES = [
   /^recruiter_cto_initial(?: \(\d+\))?\.json$/i,
   /^candidates(?: \(\d+\))?\.json$/i,
   /^candidates(?: \(\d+\))?\.csv$/i,
+  /^per-query(?: \(\d+\))?\.json$/i,
+  /^unique-candidates(?: \(\d+\))?\.json$/i,
   /^analytics(?: \(\d+\))?\.json$/i,
   /^report(?: \(\d+\))?\.md$/i,
+  /^checkpoint(?: \(\d+\))?\.json$/i,
   /^run(?: \(\d+\))?\.log$/i
 ];
 
