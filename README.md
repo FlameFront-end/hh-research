@@ -10,7 +10,7 @@
 2. Откройте DevTools → Console.
 3. Выберите вариант, вставьте файл целиком в консоль и запустите.
 
-- `hh-console.js` — быстрый iframe-тест: один запрос, три кандидата;
+- `hh-console.quick.js` — быстрый iframe-тест: один запрос, три кандидата;
 - `hh-console.full.js` — полный iframe-сбор;
 - `hh-console-window.js` — полный сбор в одном переиспользуемом видимом окне.
 - `watch-hh-downloads.js` — watcher для Safari: переносит выгрузки из Downloads в каталоги проекта.
