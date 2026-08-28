@@ -1,0 +1,10 @@
+.DS_Store
+
+# Local HH exports may contain personal data.
+results/*
+!results/.gitkeep
+
+# Local logs and editor files.
+*.log
+.idea/
+.vscode/
